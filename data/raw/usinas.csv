@@ -1,0 +1,16 @@
+﻿id_usina,nome_usina,municipio,uf,latitude,longitude,potencia_instalada_kwp,potencia_inversores_kw,quantidade_modulos,potencia_modulo_wp,quantidade_inversores,data_conexao,inclinacao_graus,orientacao,classe_consumo,modalidade,status_operacional
+UFV001,UFV Santa Luzia,Santa Luzia,MG,-19.7697,-43.8514,300.11,263.76,513,585,3,2022-01-31,18,Norte,Comercial,Junto à carga,Operacional
+UFV002,UFV Belo Horizonte,Belo Horizonte,MG,-19.9167,-43.9345,449.9,366.29,818,550,4,2025-02-11,16,Noroeste,Industrial,Autoconsumo remoto,Operacional
+UFV003,UFV Contagem,Contagem,MG,-19.9321,-44.0539,499.95,440.49,909,550,4,2021-08-10,23,Noroeste,Comercial,Junto à carga,Operacional
+UFV004,UFV Betim,Betim,MG,-19.9678,-44.1983,650.1,526.58,1182,550,5,2025-02-10,21,Norte,Industrial,Junto à carga,Operacional
+UFV005,UFV Sete Lagoas,Sete Lagoas,MG,-19.4658,-44.2467,749.75,600.04,1327,565,6,2019-01-27,17,Noroeste,Industrial,Geração compartilhada,Operacional
+UFV006,UFV Montes Claros,Montes Claros,MG,-16.7286,-43.8582,900.04,786.15,1593,565,8,2022-10-10,16,Norte,Industrial,Autoconsumo remoto,Operacional
+UFV007,UFV Uberlândia,Uberlândia,MG,-18.9186,-48.2772,1100.06,876.12,1947,565,9,2025-10-08,19,Norte,Rural,Geração compartilhada,Operacional
+UFV008,UFV Uberaba,Uberaba,MG,-19.7474,-47.9392,1250.14,1096.64,2137,585,11,2023-03-31,16,Noroeste,Industrial,Junto à carga,Operacional
+UFV009,UFV Divinópolis,Divinópolis,MG,-20.1435,-44.8907,1399.9,1109.56,2393,585,11,2023-01-21,24,Norte,Rural,Autoconsumo remoto,Operacional
+UFV010,UFV Juiz de Fora,Juiz de Fora,MG,-21.7624,-43.3434,1599.95,1305.23,2909,550,13,2022-03-31,16,Norte,Comercial,Geração compartilhada,Operacional
+UFV011,UFV Governador Valadares,Governador Valadares,MG,-18.8549,-41.9559,1800.09,1509.45,3186,565,15,2023-02-03,17,Nordeste,Industrial,Autoconsumo remoto,Operacional
+UFV012,UFV Ipatinga,Ipatinga,MG,-19.4703,-42.5476,2000.12,1720.21,3419,585,17,2019-10-20,24,Noroeste,Comercial,Junto à carga,Operacional
+UFV013,UFV Varginha,Varginha,MG,-21.5514,-45.4303,549.9,474.39,940,585,5,2024-03-08,21,Nordeste,Rural,Junto à carga,Operacional
+UFV014,UFV Poços de Caldas,Poços de Caldas,MG,-21.7878,-46.5614,800.28,692.8,1368,585,7,2022-08-21,15,Norte,Comercial,Geração compartilhada,Operacional
+UFV015,UFV Patos de Minas,Patos de Minas,MG,-18.5789,-46.5185,1000.05,860.01,1770,565,9,2021-05-14,24,Noroeste,Industrial,Autoconsumo remoto,Operacional

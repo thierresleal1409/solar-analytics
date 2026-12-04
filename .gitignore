@@ -1,0 +1,29 @@
+.venv/
+.env
+__pycache__/
+*.pyc
+data/raw/clima/
+data/processed/clima_horario.csv
+data/raw/operacional/geracao_horaria.csv
+# Jupyter e testes
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Resultados gerados pela aplicação
+resultados/
+templates/exemplo_entrada_arranjos.xlsx
+
+# Logs e arquivos temporários
+*.log
+*.tmp
+*.temp
+~$*.xlsx
+
+# Editores e sistema operacional
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
