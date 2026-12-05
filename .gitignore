@@ -27,3 +27,5 @@ templates/exemplo_entrada_arranjos.xlsx
 .DS_Store
 Thumbs.db
 desktop.ini
+# Cache local de geocodificação
+data/cache/
