@@ -43,6 +43,40 @@ Acesse a versão publicada:
 
 ---
 
+## Demonstração visual
+
+### Interface e processamento em lote
+
+[![Interface do Solar Analytics](docs/images/01_interface_processamento.png)](docs/images/01_interface_processamento.png)
+
+_Interface principal e acesso ao processamento de múltiplas usinas, arranjos e datas._
+
+### Modelo de entrada e upload
+
+[![Exemplo da planilha e área de upload](docs/images/02_processamento_lote.png)](docs/images/02_processamento_lote.png)
+
+_Exemplo de preenchimento, regras das informações e envio da planilha para processamento._
+
+### Relatório interativo
+
+[![Indicadores do relatório solar](docs/images/03_relatorio_indicadores.png)](docs/images/03_relatorio_indicadores.png)
+
+_Indicadores consolidados de potência, geração esperada, geração real, desvios e alertas._
+
+### Análise automática e comparação da geração
+
+[![Análise automática e gráfico](docs/images/04_relatorio_analise.png)](docs/images/04_relatorio_analise.png)
+
+_Conclusões automáticas e comparação entre a geração esperada e a geração real._
+
+### Resultados detalhados por usina e data
+
+[![Tabela de resultados detalhados](docs/images/05_relatorio_tabela.png)](docs/images/05_relatorio_tabela.png)
+
+_Consolidação dos resultados por usina e data, incluindo cobertura, desvios, alertas e classificação de status._
+
+---
+
 ## Problema de negócio
 
 A geração de energia solar varia de acordo com fatores como:
@@ -327,6 +361,6 @@ Engenheiro de Produção com atuação em dados, automação de processos, Busin
 
 <div align="center">
 
-Desenvolvido com Python, dados climáticos e Machine Learning.
+Projeto end-to-end desenvolvido com **Python, SQL/PostgreSQL, Machine Learning, APIs climáticas e Streamlit**.
 
 </div>
